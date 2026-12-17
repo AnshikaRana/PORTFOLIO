@@ -33,11 +33,3 @@ of the content.
 | The course list of a semester | `SEMS` at the top of `app.js` |
 | Name, introduction, contact links | `index.html` |
 | Colours, type, spacing | the `:root` block at the top of `index.html` |
-
-## Running it locally
-
-```bash
-python3 -m http.server 8000
-```
-
-then visit <http://localhost:8000>.
